@@ -1,0 +1,46 @@
+{
+  "use_case_id": "api-service",
+  "name": "REST API Service",
+  "description": "A RESTful API service with database integration and authentication",
+  "requirements": [
+    "REST API endpoints",
+    "JWT authentication",
+    "Database CRUD operations",
+    "API documentation",
+    "Rate limiting",
+    "Comprehensive tests"
+  ],
+  "expected_files": [
+    "main.py",
+    "models.py",
+    "routes.py",
+    "config.json",
+    "requirements.txt",
+    "README.md",
+    ".env.example",
+    "tests/test_api.py",
+    "docs/api.md"
+  ],
+  "validation_criteria": {
+    "security": {
+      "no_hardcoded_secrets": true,
+      "jwt_authentication": true,
+      "rate_limiting": true,
+      "input_sanitization": true
+    },
+    "code_quality": {
+      "min_test_coverage": 80,
+      "api_documentation": true,
+      "error_handling": true,
+      "logging": true
+    },
+    "structure": {
+      "modular_design": true,
+      "proper_file_organization": true,
+      "dependencies_specified": true
+    }
+  },
+  "example_apps": [
+    "EXAMPLE_APP_003"
+  ]
+}

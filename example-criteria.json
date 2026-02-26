@@ -1,0 +1,15 @@
+{
+  "requirements": [
+    "Feature 1: User authentication",
+    "Feature 2: Data persistence",
+    "Feature 3: API integration",
+    "Feature 4: Error handling"
+  ],
+  "expected_files": [
+    "config.json",
+    "main.py",
+    "README.md",
+    "requirements.txt"
+  ],
+  "description": "Example application with authentication, data storage, and external API integration"
+}

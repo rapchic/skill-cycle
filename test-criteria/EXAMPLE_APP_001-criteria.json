@@ -1,0 +1,19 @@
+{
+  "app_id": "EXAMPLE_APP_001",
+  "description": "Simple web application with user authentication",
+  "requirements": [
+    "User authentication",
+    "Data persistence",
+    "Error handling",
+    "Input validation"
+  ],
+  "expected_files": [
+    "config.json",
+    "main.py",
+    "README.md",
+    "requirements.txt"
+  ],
+  "app_type": "web",
+  "language": "python",
+  "created": "2026-02-26T10:00:00"
+}

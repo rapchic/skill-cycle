@@ -1,0 +1,41 @@
+{
+  "use_case_id": "web-app-basic",
+  "name": "Basic Web Application",
+  "description": "A simple web application with authentication and data persistence",
+  "requirements": [
+    "User registration and login",
+    "Session management",
+    "Database integration",
+    "RESTful API endpoints",
+    "Error handling and logging"
+  ],
+  "expected_files": [
+    "main.py",
+    "config.json",
+    "requirements.txt",
+    "README.md",
+    ".env.example",
+    "tests/test_main.py"
+  ],
+  "validation_criteria": {
+    "security": {
+      "no_hardcoded_secrets": true,
+      "environment_variables": true,
+      "input_validation": true
+    },
+    "code_quality": {
+      "min_test_coverage": 70,
+      "documentation_required": true,
+      "error_handling": true
+    },
+    "structure": {
+      "proper_file_organization": true,
+      "gitignore_present": true,
+      "dependencies_specified": true
+    }
+  },
+  "example_apps": [
+    "EXAMPLE_APP_001",
+    "EXAMPLE_APP_002"
+  ]
+}

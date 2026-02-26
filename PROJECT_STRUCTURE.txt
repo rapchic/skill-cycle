@@ -1,0 +1,41 @@
+AI Skill Learning System - Project Structure
+=============================================
+
+Documentation (2 files):
+  ✓ README.md              - What & How guide
+  ✓ SKILL_UPDATER.md       - Tips on skill generation
+
+Core Scripts (5 files):
+  ✓ automate_test.py       - Testing framework
+  ✓ skill_updater.py       - Skill learning engine
+  ✓ setup_test.py          - Test criteria setup
+  ✓ error_learner.py       - Error pattern detection
+  ✓ convert_criteria.py    - Criteria converter
+
+Validators (8 files):
+  ✓ json_validator.py
+  ✓ readme_validator.py
+  ✓ code_quality_validator.py
+  ✓ security_validator.py
+  ✓ documentation_validator.py
+  ✓ dependency_validator.py
+  ✓ test_validator.py
+  ✓ structure_validator.py
+
+Skills:
+  ✓ skills/README.md
+  ✓ skills/app-quality-example/SKILL.md
+
+Configuration:
+  ✓ .gitignore
+  ✓ LICENSE (MIT)
+  ✓ example-criteria.json
+
+Directories:
+  ✓ test-apps/      (empty, ready for use)
+  ✓ test-criteria/  (empty, ready for use)
+  ✓ use-cases/      (empty, ready for use)
+  ✓ results/        (empty, ready for use)
+
+Status: ✅ CLEAN - No proprietary references
+        ✅ READY - For public release

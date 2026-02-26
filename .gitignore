@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test data
+test-apps/*/
+!test-apps/.gitkeep
+results/*.json
+!results/.gitkeep
+
+# Error learning
+.dev/comparison/*.json
+!.dev/comparison/.gitkeep
+.dev/planning/*.md
+!.dev/planning/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+converted-criteria.json
